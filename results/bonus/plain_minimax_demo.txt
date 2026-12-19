@@ -1,0 +1,3 @@
+Large layout: plain Minimax (depth 3) vs adversarial ghost (depth 2)
+WIN, score 634, 26 moves, 8/8 pellets
+Pac-Man moves: RRRRRRDDLLLLLDDLDDRRRRRRUU
